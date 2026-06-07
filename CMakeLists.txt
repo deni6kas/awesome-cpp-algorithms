@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.16)
+project(awesome_cpp_algorithms LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+add_executable(BFSAllPairs BFSAllPairs.cpp)
+add_executable(Dijkstra Dijkstra.cpp)
+add_executable(SPFA SPFA.cpp)
+add_executable(LCA LCA.cpp)
+add_executable(BitsetFloyd BitsetFloyd.cpp)
+add_executable(Sieve Sieve.cpp)
+add_executable(RollingHash RollingHash.cpp)
+add_executable(MaxFlow MaxFlow.cpp)
